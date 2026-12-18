@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "slug": "pdf-tools",
+  "name": "PDF Tools",
+  "repository": "amerged-org/ohmyhost-template-pdf-tools",
+  "license": "MIT",
+  "alternativeTo": "Adobe Acrobat, Smallpdf, iLovePDF",
+  "runtime": {
+    "mode": "static",
+    "database": false,
+    "crons": false,
+    "freePlanCompatible": true
+  },
+  "tables": [],
+  "demoUrl": "https://tpl-pdf-tools.check.omh.st"
+}
